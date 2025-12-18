@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../globals.css">
+    <title>Estoque e Vendas</title>
+</head>
+<body>
+         <header>
+        <div class="header-content">
+      <h1>Atividades PHP web</h1>
+      <nav>
+        <ul>
+          
+           <div class="links">
+
+            
+              <a href="../atv1-phpweb/calculoMedia.html">Cálculo Média</a>
+            
+              <a href="../atv2-phpweb/comissao.html">Cálculo Comissão</a>
+
+              <a href="../atv3-phpweb/estoqueVendas.html">Cálculo Estoque e Vendas</a>
+
+              <a href="../exemplos-html/form1.html">Formulário</a>
+          </div>
+          </div>
+          </header>
+    <h1>Cálculo de estoque e Vendas</h1>
+    <div class="card">
+        <form class="form" action="./calcEstoqueVendas.php" method="post">
+            <br>
+
+            <label for="txtProd1">Produto 1: </label><br>
+            <input type="text" name="txtProd1" id="txtProd1"><br><br>
+
+            <label for="precoUnit1">Preço Unitário: </label><br>
+            <input type="number" name="precoUnit1" id="precoUnit1"><br><br>
+
+            <label for="estoque1">Estoque Inicial: </label><br>
+            <input type="number" name="estoque1" id="estoque1"><br><br>
+
+            <label for="qtdVendas1">Quantidade de Vendas: </label><br>
+            <input type="number" name="qtdVendas1" id="qtdVendas1"><br><br><br>
+
+            
+
+            <label for="txtProd2">Produto 2: </label><br>
+            <input type="text" name="txtProd2" id="txtProd2"><br><br>
+
+            <label for="precoUnit2">Preço Unitário: </label><br>
+            <input type="number" name="precoUnit2" id="precoUnit2"><br><br>
+
+            <label for="estoque2">Estoque Inicial: </label><br>
+            <input type="number" name="estoque2" id="estoque2"><br><br>
+
+            <label for="qtdVendas2">Quantidade de Vendas: </label><br>
+            <input type="number" name="qtdVendas2" id="qtdVendas2"><br><br>
+
+            <button class="enviar" type="submit">Estoque</button>
+
+        </form>
+    </div>
+</body>
+</html>

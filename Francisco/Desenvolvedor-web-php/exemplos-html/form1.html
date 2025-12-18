@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário Cadastro</title>
+    <link rel="stylesheet" href="../globals.css">
+</head>
+<body>
+    <h1>Formulário de Cadastro</h1>
+    <form class="form"  action="#" method="post"> 
+<label for="nome">Nome</label><br>
+<input type="nome" id="nome" name="name"><br><br>
+<!-- campo de email -->
+<label for="email">E-mail</label><br>
+<input type="email" id="email" name="email"><br><br>
+<!-- campo senha -->
+<label for="senha">Senha</label><br>
+<input type="password" id="senha" name="senha"><br><br><!-- -->
+<!-- Menu suspenso -->
+<label for="cidade">Cidade</label><br>
+<select name="cidade" id="cidade">
+<option value="ctba">Curitiba</option>
+<option value="Inda">Londrina</option>
+<option value="mrga">Maringá</option>
+</select><br><br>
+<p>Sexo</p>
+<input type="radio" id="masculino" name="sexo" value="M">Masculino<BR>
+<input type="radio" id="feminino" name="sexo" value="F">Feminino<br><br>
+<!-- type radio selecionamos apenas uma opção -->
+<!-- Caixas de seleção ou checkbox -->
+<p>Interesses</p>
+ <div class="radio">
+    <input type="checkbox" id="tecnologia" name="interesses"
+    value="tecnologia">
+    <label type="tecnologia">tecnologia</label><br>
+    <input type="checkbox" id="desing" name="interesses" value="desing">
+    <label for="desing">Desing</label><br>
+    <input type="checkbox" id="ia" name="interesses" value="la"> <label for="ia">Inteligência Artificial</label><br>
+    <!-- Área do texto -->
+    <label for="mensagem">mensagem</label><br>
+    <textarea name="mensagem" id="mensagem" cols="40"></textarea><br><br>
+ </div>
+<!--botões -->
+<button type="submit">Enviar</button>
+<button type="reset">limpar campos</button>    
+
+    </form>
+</body>
+</html>

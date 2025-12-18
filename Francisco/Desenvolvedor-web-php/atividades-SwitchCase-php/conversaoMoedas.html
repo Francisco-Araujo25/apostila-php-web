@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversão de Moeda</title>
+    <link rel="stylesheet" href="../globals.css">
+</head>
+<body>
+    <form class="form" action="conversaoMoedas.php" method="post">
+        <label>Digite o valor em reais:</label>
+        <input type="number" name="valor" step="0.01" required><br><br>
+
+    <label>Escolha a moeda para conversão:</label><br>
+        <input type="radio" name="moeda" value="1"> Dólar (USD) <br>
+        <input type="radio" name="moeda" value="2"> Euro (EUR) <br>
+        <input type="radio" name="moeda" value="3"> Libra (GBP) <br>
+        <input type="radio" name="moeda" value="4"> Peso Argentino (ARS) <br>
+
+        <br>
+        <button type="submit">Converter</button>
+    </form>
+</body>
+</html>
+
